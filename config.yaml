@@ -1,0 +1,30 @@
+# Bluetooth Keeper 設定ファイル
+# 詳細は README.md を参照
+
+audio:
+  # 音量 (dB): -80〜0 の範囲で指定
+  # -60: 極小音量（推奨）
+  # -70〜-80: ほぼ無音（聞こえる場合はこちら）
+  volume: -80
+
+  # 周波数 (Hz): 正弦波モードで使用
+  frequency: 1000
+
+  # 音の種類:
+  #   "noise"   - ホワイトノイズ（推奨）
+  #   "sine"    - 正弦波（1000Hz等）
+  #   "lowfreq" - 超低周波（20Hz）
+  wave_type: "noise"
+
+  # オーディオデバイスID
+  # null: 自動選択（デフォルト出力デバイス）
+  # 数値: 特定デバイスを指定（--list-devices で確認）
+  device_id: null
+
+  # サンプリングレート (Hz)
+  sample_rate: 44100
+
+  # バッファサイズ
+  # 512: 低レイテンシ（推奨）
+  # 1024-2048: CPU負荷が高い場合に増やす
+  buffer_size: 512

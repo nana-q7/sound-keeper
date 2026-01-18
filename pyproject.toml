@@ -1,0 +1,19 @@
+[project]
+name = "bluetooth-keeper"
+version = "1.0.0"
+description = "Bluetoothスピーカーの自動切断を防止する常駐アプリ"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "sounddevice>=0.4.6",
+    "numpy>=1.21.0",
+    "pyyaml>=6.0",
+    "pystray>=0.19.0",
+    "pillow>=10.0.0",
+]
+
+[dependency-groups]
+dev = []
+build = [
+    "pyinstaller>=5.0",
+]
